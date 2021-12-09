@@ -3,6 +3,7 @@ Welcome to the hyttpo wiki!
 You can use:
 - hyttpo.request({ ...params })
 - hyttpo.METHODNAME(url, { ...params })
+  
 
 ```js
 hyttpo.request({
