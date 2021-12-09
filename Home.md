@@ -1,6 +1,6 @@
 You can use:
-- hyttpo.request({ ...params })
-- hyttpo.METHODNAME(url, { ...params })
+- `hyttpo.request({ ...params })`
+- `hyttpo.METHODNAME(url, { ...params })`
   
 
 ```js
