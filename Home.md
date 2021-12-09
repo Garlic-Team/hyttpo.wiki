@@ -1,5 +1,3 @@
-Welcome to the hyttpo wiki!
-
 You can use:
 - hyttpo.request({ ...params })
 - hyttpo.METHODNAME(url, { ...params })
@@ -19,3 +17,5 @@ hyttpo.get('url')
     .catch(e => e)
     .then(res => console.log(res))
 ```
+
+Documentation: https://garlic-team.github.io/hyttpo/
