@@ -1,5 +1,5 @@
 ## Download Stream
-```js
+```cjs
 const hyttpo = require('hyttpo').default;
 const fs = require('fs');
 
