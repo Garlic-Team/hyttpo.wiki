@@ -1,3 +1,6 @@
+# NEW GUIDE: https://garlic-team.js.org/guide/hyttpo/ 
+# NEW DOCS: https://garlic-team.js.org/docs/#/docs/hyttpo/master/general/welcome
+
 You can use:
 - `hyttpo.request({ ...params })`
 - `hyttpo.METHODNAME(url, { ...params })`
